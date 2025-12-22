@@ -22,7 +22,7 @@ httpx==0.28.1
 tenacity==9.1.2
 
 # Task Scheduling
-apscheduler==3.11.1
+apscheduler==3.11.2
 croniter>=2.0.0
 
 # Testing
